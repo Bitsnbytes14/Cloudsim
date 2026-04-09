@@ -1,0 +1,7 @@
+Download cloudsim-3.0.3.jar from:
+https://github.com/Cloudslab/cloudsim/releases/tag/cloudsim-3.0.3
+
+Place the JAR file in this directory (lib/).
+
+Then in IntelliJ:
+  File → Project Structure → Modules → Dependencies → (+) JARs → select the JAR
