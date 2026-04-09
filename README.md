@@ -4,7 +4,7 @@
 ```
 VMConsolidation/
 ├── lib/
-│   └── cloudsim-3.0.3.jar        ← place downloaded JAR here
+│   └── cloudsim-3.0.3.jar        
 ├── src/
 │   └── main/
 │       ├── MainSimulation.java
